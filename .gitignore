@@ -107,10 +107,7 @@ dmypy.json
 cython_debug/
 
 # Visual Studio Code # 
-.vscode/* 
-!.vscode/settings.json 
-!.vscode/tasks.json 
-!.vscode/launch.json 
-!.vscode/extensions.json 
 .history
 
+branch_structure.json
+.gitignore
